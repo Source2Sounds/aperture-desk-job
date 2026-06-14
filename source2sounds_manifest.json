@@ -1,0 +1,40 @@
+{
+  "cli": "Source2Viewer-CLI",
+  "collision_policy": "suffix",
+  "game": {
+    "description": "Aperture Desk Job Sound Files",
+    "install_names": [
+      "Aperture Desk Job"
+    ],
+    "slug": "aperture-desk-job",
+    "title": "Aperture Desk Job"
+  },
+  "generated_at": "2026-06-14T01:14:04.325800+00:00",
+  "include_maps": true,
+  "install": {
+    "directory": "Aperture Desk Job",
+    "steam_common_folder": "<local Steam common folder>"
+  },
+  "primary_only": true,
+  "totals": {
+    "collisions": 0,
+    "duplicates": 0,
+    "written": 2131
+  },
+  "vpks": [
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/core/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 37
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "game/steampal/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 2094
+    }
+  ]
+}
